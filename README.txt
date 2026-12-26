@@ -1,8 +1,8 @@
 # Website HIMAPSI — versi multi-page
 
 ## Cara menjalankan
-1. Ekstrak folder `himapsi-multipage`.
-2. Buka `index.html` di browser.
+1. buka link
+2. lalu sudah siap jalan
 3. Gunakan menu navigasi untuk berpindah halaman.
 
 ## Struktur
