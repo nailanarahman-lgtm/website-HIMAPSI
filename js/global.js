@@ -2,6 +2,7 @@
 (function () {
   "use strict";
 
+  document.documentElement.classList.add("js");
   const header = document.getElementById("header");
   const navToggle = document.getElementById("nav-toggle");
   const mainNav = document.getElementById("main-nav");

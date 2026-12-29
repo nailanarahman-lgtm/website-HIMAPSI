@@ -2391,3 +2391,26 @@ html:not([data-page="beranda"]) main > :first-child {
     radial-gradient(500px 450px at 4% 500px, rgba(255, 217, 199, 0.55), rgba(255, 217, 199, 0) 72%),
     var(--bg);
 }
+
+/* Garis warna saat hover, seperti kartu Divisi */
+.team-card, .service-card, .agenda-card, .article-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.team-card::after, .service-card::after,
+.agenda-card::after, .article-card::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 4px;
+  background: linear-gradient(90deg, #9284f8, #ffd9c7);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s var(--ease);
+}
+
+.team-card:hover::after, .service-card:hover::after,
+.agenda-card:hover::after, .article-card:hover::after {
+  transform: scaleX(1);
+}

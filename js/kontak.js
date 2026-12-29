@@ -55,10 +55,10 @@
       if (successBox) successBox.hidden = true;
       firstInvalid.focus(); return;
     }
-    const message = "Halo HIMAPSI! Saya ingin menghubungi layanan.\\n\\n" +
-      "Nama: " + fields.nama.el.value.trim() + "\\n" +
-      "WhatsApp: " + fields.wa.el.value.trim() + "\\n" +
-      "Topik: " + fields.topik.el.value + "\\n\\nPesan:\\n" +
+    const message = "Halo HIMAPSI! Saya ingin menghubungi layanan.\n\n" +
+      "Nama: " + fields.nama.el.value.trim() + "\n" +
+      "WhatsApp: " + fields.wa.el.value.trim() + "\n" +
+      "Topik: " + fields.topik.el.value + "\n\nPesan:\n" +
       fields.pesan.el.value.trim();
     const waUrl = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(message);
     if (successWa) successWa.href = waUrl;
