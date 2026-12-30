@@ -6,7 +6,7 @@
   const successBox = document.getElementById("form-success");
   const successText = document.getElementById("success-text");
   const successWa = document.getElementById("success-wa");
-  const WA_NUMBER = "6287826567211";
+  const WA_NUMBER = "6285842880631";
   const fields = {
     nama: { el: document.getElementById("nama"), err: document.getElementById("err-nama"),
       validate: v => !v.trim() ? "Nama wajib diisi." : v.trim().length < 2 ? "Nama minimal 2 karakter." : "" },
