@@ -8,4 +8,4 @@
 - `js/<halaman>.js`: JavaScript khusus halaman.
 
 ## Catatan
-- `setelah ini selesai fukc it off.
+- `saya kerjakan sendiri
